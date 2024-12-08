@@ -4,7 +4,7 @@
 
 ## Extends
 
-- `ValueObject`\<\{ `code`: `string`; \}\>
+- [`ValueObject`](../wiki/Class.ValueObject)\<\{ `code`: `string`; \}\>
 
 ## Constructors
 
@@ -26,11 +26,11 @@
 
 #### Inherited from
 
-`ValueObject<{ code: string }>.constructor`
+[`ValueObject`](../wiki/Class.ValueObject).[`constructor`](../wiki/Class.ValueObject#constructors)
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -44,11 +44,11 @@
 
 #### Inherited from
 
-`ValueObject.props`
+[`ValueObject`](../wiki/Class.ValueObject).[`props`](../wiki/Class.ValueObject#props-1)
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
 
 ## Methods
 
@@ -60,7 +60,7 @@
 
 ##### vo?
 
-`ValueObject`\<\{ `code`: `string`; \}\>
+[`ValueObject`](../wiki/Class.ValueObject)\<\{ `code`: `string`; \}\>
 
 #### Returns
 
@@ -68,11 +68,11 @@
 
 #### Inherited from
 
-`ValueObject.equals`
+[`ValueObject`](../wiki/Class.ValueObject).[`equals`](../wiki/Class.ValueObject#equals)
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -86,7 +86,7 @@
 
 #### Defined in
 
-[valueObject/CurrencyCode.ts:17](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/CurrencyCode.ts#L17)
+[valueObject/CurrencyCode.ts:17](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/CurrencyCode.ts#L17)
 
 ***
 
@@ -106,4 +106,4 @@
 
 #### Defined in
 
-[valueObject/CurrencyCode.ts:13](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/CurrencyCode.ts#L13)
+[valueObject/CurrencyCode.ts:13](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/CurrencyCode.ts#L13)

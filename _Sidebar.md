@@ -17,6 +17,8 @@
 - [DocumentLine](../wiki/Class.DocumentLine)
 - [DocumentLineId](../wiki/Class.DocumentLineId)
 - [DocumentType](../wiki/Class.DocumentType)
+- [Entity](../wiki/Class.Entity)
+- [EntityId](../wiki/Class.EntityId)
 - [Identifier](../wiki/Class.Identifier)
 - [InvoiceReference](../wiki/Class.InvoiceReference)
 - [Party](../wiki/Class.Party)
@@ -29,6 +31,7 @@
 - [Tax](../wiki/Class.Tax)
 - [TaxId](../wiki/Class.TaxId)
 - [UblReader](../wiki/Class.UblReader)
+- [ValueObject](../wiki/Class.ValueObject)
 
 ### Interfaces
 

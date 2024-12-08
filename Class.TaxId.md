@@ -4,7 +4,7 @@
 
 ## Extends
 
-- `EntityId`\<`string`\>
+- [`EntityId`](../wiki/Class.EntityId)\<`string`\>
 
 ## Constructors
 
@@ -28,11 +28,11 @@
 
 #### Overrides
 
-`EntityId<string>.constructor`
+[`EntityId`](../wiki/Class.EntityId).[`constructor`](../wiki/Class.EntityId#constructors)
 
 #### Defined in
 
-[interface/ITax.ts:14](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/interface/ITax.ts#L14)
+[interface/ITax.ts:14](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L14)
 
 ## Properties
 
@@ -42,11 +42,11 @@
 
 #### Inherited from
 
-`EntityId._recordId`
+[`EntityId`](../wiki/Class.EntityId).[`_recordId`](../wiki/Class.EntityId#_recordid)
 
 #### Defined in
 
-[base/EntityId.ts:14](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L14)
+[base/EntityId.ts:14](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L14)
 
 ***
 
@@ -56,11 +56,11 @@
 
 #### Inherited from
 
-`EntityId._uuid`
+[`EntityId`](../wiki/Class.EntityId).[`_uuid`](../wiki/Class.EntityId#_uuid)
 
 #### Defined in
 
-[base/EntityId.ts:15](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L15)
+[base/EntityId.ts:15](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L15)
 
 ***
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:12](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/interface/ITax.ts#L12)
+[interface/ITax.ts:12](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L12)
 
 ## Accessors
 
@@ -86,11 +86,11 @@
 
 #### Inherited from
 
-`EntityId.hashOptions`
+[`EntityId`](../wiki/Class.EntityId).[`hashOptions`](../wiki/Class.EntityId#hashoptions)
 
 #### Defined in
 
-[base/EntityId.ts:31](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L31)
+[base/EntityId.ts:31](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L31)
 
 ## Methods
 
@@ -102,7 +102,7 @@
 
 ##### id
 
-`EntityId`\<`string`\>
+[`EntityId`](../wiki/Class.EntityId)\<`string`\>
 
 #### Returns
 
@@ -110,17 +110,17 @@
 
 #### Inherited from
 
-`EntityId.equals`
+[`EntityId`](../wiki/Class.EntityId).[`equals`](../wiki/Class.EntityId#equals)
 
 #### Defined in
 
-[base/EntityId.ts:65](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L65)
+[base/EntityId.ts:65](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L65)
 
 ***
 
 ### fromHash()
 
-> **fromHash**(`hash`): `EntityId`\<`string`\>
+> **fromHash**(`hash`): [`EntityId`](../wiki/Class.EntityId)\<`string`\>
 
 #### Parameters
 
@@ -130,15 +130,15 @@
 
 #### Returns
 
-`EntityId`\<`string`\>
+[`EntityId`](../wiki/Class.EntityId)\<`string`\>
 
 #### Inherited from
 
-`EntityId.fromHash`
+[`EntityId`](../wiki/Class.EntityId).[`fromHash`](../wiki/Class.EntityId#fromhash)
 
 #### Defined in
 
-[base/EntityId.ts:43](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L43)
+[base/EntityId.ts:43](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L43)
 
 ***
 
@@ -152,11 +152,11 @@
 
 #### Inherited from
 
-`EntityId.toHash`
+[`EntityId`](../wiki/Class.EntityId).[`toHash`](../wiki/Class.EntityId#tohash)
 
 #### Defined in
 
-[base/EntityId.ts:35](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L35)
+[base/EntityId.ts:35](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L35)
 
 ***
 
@@ -170,11 +170,11 @@
 
 #### Inherited from
 
-`EntityId.toPrimitive`
+[`EntityId`](../wiki/Class.EntityId).[`toPrimitive`](../wiki/Class.EntityId#toprimitive)
 
 #### Defined in
 
-[base/EntityId.ts:57](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L57)
+[base/EntityId.ts:57](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L57)
 
 ***
 
@@ -188,8 +188,8 @@
 
 #### Inherited from
 
-`EntityId.toString`
+[`EntityId`](../wiki/Class.EntityId).[`toString`](../wiki/Class.EntityId#tostring)
 
 #### Defined in
 
-[base/EntityId.ts:61](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/EntityId.ts#L61)
+[base/EntityId.ts:61](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/EntityId.ts#L61)

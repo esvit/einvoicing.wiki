@@ -4,7 +4,7 @@
 
 ## Extends
 
-- `Entity`\<[`ITax`](../wiki/Interface.ITax), `string`, [`TaxId`](../wiki/Class.TaxId)\>
+- [`Entity`](../wiki/Class.Entity)\<[`ITax`](../wiki/Interface.ITax), `string`, [`TaxId`](../wiki/Class.TaxId)\>
 
 ## Constructors
 
@@ -28,11 +28,11 @@
 
 #### Inherited from
 
-`Entity<ITax, string, TaxId>.constructor`
+[`Entity`](../wiki/Class.Entity).[`constructor`](../wiki/Class.Entity#constructors)
 
 #### Defined in
 
-[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L18)
+[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L18)
 
 ## Properties
 
@@ -42,11 +42,11 @@
 
 #### Inherited from
 
-`Entity._id`
+[`Entity`](../wiki/Class.Entity).[`_id`](../wiki/Class.Entity#_id)
 
 #### Defined in
 
-[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L15)
+[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L15)
 
 ***
 
@@ -56,11 +56,11 @@
 
 #### Inherited from
 
-`Entity.props`
+[`Entity`](../wiki/Class.Entity).[`props`](../wiki/Class.Entity#props-1)
 
 #### Defined in
 
-[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L16)
+[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L16)
 
 ## Accessors
 
@@ -76,11 +76,11 @@
 
 #### Inherited from
 
-`Entity.id`
+[`Entity`](../wiki/Class.Entity).[`id`](../wiki/Class.Entity#id-1)
 
 #### Defined in
 
-[base/Entity.ts:43](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L43)
+[base/Entity.ts:43](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L43)
 
 ## Methods
 
@@ -92,7 +92,7 @@
 
 ##### object?
 
-`Entity`\<[`ITax`](../wiki/Interface.ITax), `string`, [`TaxId`](../wiki/Class.TaxId)\>
+[`Entity`](../wiki/Class.Entity)\<[`ITax`](../wiki/Interface.ITax), `string`, [`TaxId`](../wiki/Class.TaxId)\>
 
 #### Returns
 
@@ -100,11 +100,11 @@
 
 #### Inherited from
 
-`Entity.equals`
+[`Entity`](../wiki/Class.Entity).[`equals`](../wiki/Class.Entity#equals)
 
 #### Defined in
 
-[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L27)
+[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L27)
 
 ***
 
@@ -118,11 +118,11 @@
 
 #### Inherited from
 
-`Entity.toJSON`
+[`Entity`](../wiki/Class.Entity).[`toJSON`](../wiki/Class.Entity#tojson)
 
 #### Defined in
 
-[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/Entity.ts#L51)
+[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/Entity.ts#L51)
 
 ***
 
@@ -136,11 +136,11 @@
 
 #### Overrides
 
-`Entity.toPrimitive`
+[`Entity`](../wiki/Class.Entity).[`toPrimitive`](../wiki/Class.Entity#toprimitive)
 
 #### Defined in
 
-[entity/Tax.ts:17](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/entity/Tax.ts#L17)
+[entity/Tax.ts:17](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/entity/Tax.ts#L17)
 
 ***
 
@@ -160,4 +160,4 @@
 
 #### Defined in
 
-[entity/Tax.ts:13](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/entity/Tax.ts#L13)
+[entity/Tax.ts:13](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/entity/Tax.ts#L13)

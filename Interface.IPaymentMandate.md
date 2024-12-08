@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:15](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/PaymentMandate.ts#L15)
+[valueObject/PaymentMandate.ts:15](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentMandate.ts#L15)
 
 ***
 
@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:12](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/PaymentMandate.ts#L12)
+[valueObject/PaymentMandate.ts:12](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentMandate.ts#L12)

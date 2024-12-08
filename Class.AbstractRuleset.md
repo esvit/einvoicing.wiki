@@ -42,4 +42,4 @@ MIT https://opensource.org/licenses/MIT
 
 #### Defined in
 
-[ruleset/AbstractRuleset.ts:11](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/ruleset/AbstractRuleset.ts#L11)
+[ruleset/AbstractRuleset.ts:11](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/ruleset/AbstractRuleset.ts#L11)

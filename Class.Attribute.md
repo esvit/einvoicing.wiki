@@ -4,7 +4,7 @@
 
 ## Extends
 
-- `ValueObject`\<[`IAttribute`](../wiki/Interface.IAttribute)\>
+- [`ValueObject`](../wiki/Class.ValueObject)\<[`IAttribute`](../wiki/Interface.IAttribute)\>
 
 ## Constructors
 
@@ -24,11 +24,11 @@
 
 #### Inherited from
 
-`ValueObject<IAttribute>.constructor`
+[`ValueObject`](../wiki/Class.ValueObject).[`constructor`](../wiki/Class.ValueObject#constructors)
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -38,11 +38,11 @@
 
 #### Inherited from
 
-`ValueObject.props`
+[`ValueObject`](../wiki/Class.ValueObject).[`props`](../wiki/Class.ValueObject#props-1)
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
 
 ## Methods
 
@@ -54,7 +54,7 @@
 
 ##### vo?
 
-`ValueObject`\<[`IAttribute`](../wiki/Interface.IAttribute)\>
+[`ValueObject`](../wiki/Class.ValueObject)\<[`IAttribute`](../wiki/Interface.IAttribute)\>
 
 #### Returns
 
@@ -62,11 +62,11 @@
 
 #### Inherited from
 
-`ValueObject.equals`
+[`ValueObject`](../wiki/Class.ValueObject).[`equals`](../wiki/Class.ValueObject#equals)
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[valueObject/Attribute.ts:21](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/Attribute.ts#L21)
+[valueObject/Attribute.ts:21](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Attribute.ts#L21)
 
 ***
 
@@ -100,4 +100,4 @@
 
 #### Defined in
 
-[valueObject/Attribute.ts:17](https://github.com/esvit/einvoicing/blob/1c90a19f6974459b73a590c4b7f084f8bc8e4b5b/src/valueObject/Attribute.ts#L17)
+[valueObject/Attribute.ts:17](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Attribute.ts#L17)
