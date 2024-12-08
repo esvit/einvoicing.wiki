@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,211 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### addressLines
+
+#### Get Signature
+
+> **get** **addressLines**(): `string`[]
+
+Get the address lines.
+
+##### Returns
+
+`string`[]
+
+#### Set Signature
+
+> **set** **addressLines**(`value`): `void`
+
+Set the address lines.
+
+##### Parameters
+
+###### value
+
+`string`[]
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:99](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L99)
+
+***
+
+### cityName
+
+#### Get Signature
+
+> **get** **cityName**(): `string`
+
+Get the city name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **cityName**(`value`): `void`
+
+Set the city name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:57](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L57)
+
+***
+
+### countryCode
+
+#### Get Signature
+
+> **get** **countryCode**(): `string`
+
+Get the country code.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **countryCode**(`value`): `void`
+
+Set the country code.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:29](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L29)
+
+***
+
+### postalZone
+
+#### Get Signature
+
+> **get** **postalZone**(): `string`
+
+Get the postal zone.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **postalZone**(`value`): `void`
+
+Set the postal zone.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:71](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L71)
+
+***
+
+### streetName
+
+#### Get Signature
+
+> **get** **streetName**(): `string`
+
+Get the street name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **streetName**(`value`): `void`
+
+Set the street name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:85](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L85)
+
+***
+
+### subdivision
+
+#### Get Signature
+
+> **get** **subdivision**(): `string`
+
+Get the subdivision.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **subdivision**(`value`): `void`
+
+Set the subdivision.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Address.ts:43](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L43)
 
 ## Methods
 
@@ -66,7 +270,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +284,7 @@
 
 #### Defined in
 
-[valueObject/Address.ts:26](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Address.ts#L26)
+[valueObject/Address.ts:110](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L110)
 
 ***
 
@@ -100,4 +304,4 @@
 
 #### Defined in
 
-[valueObject/Address.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Address.ts#L22)
+[valueObject/Address.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Address.ts#L22)

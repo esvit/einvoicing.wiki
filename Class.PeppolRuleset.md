@@ -2,20 +2,6 @@
 
 # Class: PeppolRuleset
 
-AbstractRuleset.ts
-
-## Copyright
-
-Vitalii Savchuk <esvit666@gmail.com>
-
-## Package
-
-einvoicing
-
-## Licence
-
-MIT https://opensource.org/licenses/MIT
-
 ## Extends
 
 - [`AbstractRuleset`](../wiki/Class.AbstractRuleset)
@@ -34,6 +20,26 @@ MIT https://opensource.org/licenses/MIT
 
 [`AbstractRuleset`](../wiki/Class.AbstractRuleset).[`constructor`](../wiki/Class.AbstractRuleset#constructors)
 
+## Accessors
+
+### rules
+
+#### Get Signature
+
+> **get** **rules**(): `object`
+
+##### Returns
+
+`object`
+
+#### Overrides
+
+[`AbstractRuleset`](../wiki/Class.AbstractRuleset).[`rules`](../wiki/Class.AbstractRuleset#rules)
+
+#### Defined in
+
+[ruleset/PeppolRuleset.ts:17](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/ruleset/PeppolRuleset.ts#L17)
+
 ## Methods
 
 ### getCustomizationID()
@@ -50,4 +56,28 @@ MIT https://opensource.org/licenses/MIT
 
 #### Defined in
 
-[ruleset/PeppolRuleset.ts:13](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/ruleset/PeppolRuleset.ts#L13)
+[ruleset/PeppolRuleset.ts:13](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/ruleset/PeppolRuleset.ts#L13)
+
+***
+
+### validate()
+
+> **validate**(`document`): `IValidationResult`
+
+#### Parameters
+
+##### document
+
+[`Document`](../wiki/Class.Document)
+
+#### Returns
+
+`IValidationResult`
+
+#### Inherited from
+
+[`AbstractRuleset`](../wiki/Class.AbstractRuleset).[`validate`](../wiki/Class.AbstractRuleset#validate)
+
+#### Defined in
+
+[ruleset/AbstractRuleset.ts:27](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/ruleset/AbstractRuleset.ts#L27)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,109 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### content
+
+#### Get Signature
+
+> **get** **content**(): `string`
+
+Get the content.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **content**(`value`): `void`
+
+Set the content.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/BinaryObject.ts:61](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L61)
+
+***
+
+### filename
+
+#### Get Signature
+
+> **get** **filename**(): `string`
+
+Get the filename.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **filename**(`value`): `void`
+
+Set the filename.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/BinaryObject.ts:47](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L47)
+
+***
+
+### mimeCode
+
+#### Get Signature
+
+> **get** **mimeCode**(): `string`
+
+Get the MIME code.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **mimeCode**(`value`): `void`
+
+Set the MIME code.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/BinaryObject.ts:33](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L33)
 
 ## Methods
 
@@ -66,7 +168,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +182,7 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:30](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/BinaryObject.ts#L30)
+[valueObject/BinaryObject.ts:72](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L72)
 
 ***
 
@@ -100,7 +202,7 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/BinaryObject.ts#L18)
+[valueObject/BinaryObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L18)
 
 ***
 
@@ -120,4 +222,4 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/BinaryObject.ts#L22)
+[valueObject/BinaryObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/BinaryObject.ts#L22)

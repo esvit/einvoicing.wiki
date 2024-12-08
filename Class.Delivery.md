@@ -6,6 +6,10 @@
 
 - [`ValueObject`](../wiki/Class.ValueObject)\<[`IDelivery`](../wiki/Interface.IDelivery)\>
 
+## Implements
+
+- [`IDelivery`](../wiki/Interface.IDelivery)
+
 ## Constructors
 
 ### new Delivery()
@@ -28,7 +32,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +46,159 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### address
+
+#### Get Signature
+
+> **get** **address**(): [`Address`](../wiki/Class.Address)
+
+Get the delivery postal address.
+
+##### Returns
+
+[`Address`](../wiki/Class.Address)
+
+#### Set Signature
+
+> **set** **address**(`value`): `void`
+
+Set the delivery postal address.
+
+##### Parameters
+
+###### value
+
+[`Address`](../wiki/Class.Address)
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IDelivery`](../wiki/Interface.IDelivery).[`address`](../wiki/Interface.IDelivery#address)
+
+#### Defined in
+
+[valueObject/Delivery.ts:77](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L77)
+
+***
+
+### date
+
+#### Get Signature
+
+> **get** **date**(): [`DateOnly`](../wiki/Class.DateOnly)
+
+Get the actual delivery date.
+
+##### Returns
+
+[`DateOnly`](../wiki/Class.DateOnly)
+
+#### Set Signature
+
+> **set** **date**(`value`): `void`
+
+Set the actual delivery date.
+
+##### Parameters
+
+###### value
+
+[`DateOnly`](../wiki/Class.DateOnly)
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IDelivery`](../wiki/Interface.IDelivery).[`date`](../wiki/Interface.IDelivery#date)
+
+#### Defined in
+
+[valueObject/Delivery.ts:49](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L49)
+
+***
+
+### locationId
+
+#### Get Signature
+
+> **get** **locationId**(): `string`
+
+Get the delivery location identifier.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **locationId**(`value`): `void`
+
+Set the delivery location identifier.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IDelivery`](../wiki/Interface.IDelivery).[`locationId`](../wiki/Interface.IDelivery#locationid)
+
+#### Defined in
+
+[valueObject/Delivery.ts:63](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L63)
+
+***
+
+### name
+
+#### Get Signature
+
+> **get** **name**(): `string`
+
+Get the delivery name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **name**(`value`): `void`
+
+Set the delivery name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IDelivery`](../wiki/Interface.IDelivery).[`name`](../wiki/Interface.IDelivery#name)
+
+#### Defined in
+
+[valueObject/Delivery.ts:35](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L35)
 
 ## Methods
 
@@ -66,7 +222,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +236,7 @@
 
 #### Defined in
 
-[valueObject/Delivery.ts:32](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Delivery.ts#L32)
+[valueObject/Delivery.ts:88](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L88)
 
 ***
 
@@ -100,4 +256,4 @@
 
 #### Defined in
 
-[valueObject/Delivery.ts:28](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Delivery.ts#L28)
+[valueObject/Delivery.ts:28](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Delivery.ts#L28)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,109 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### account
+
+#### Get Signature
+
+> **get** **account**(): `string`
+
+Get the receiving account ID.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **account**(`value`): `void`
+
+Set the receiving account ID.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/PaymentTransfer.ts:30](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentTransfer.ts#L30)
+
+***
+
+### name
+
+#### Get Signature
+
+> **get** **name**(): `string`
+
+Get the receiving account name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **name**(`value`): `void`
+
+Set the receiving account name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/PaymentTransfer.ts:44](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentTransfer.ts#L44)
+
+***
+
+### provider
+
+#### Get Signature
+
+> **get** **provider**(): `string`
+
+Get the service provider ID.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **provider**(`value`): `void`
+
+Set the service provider ID.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/PaymentTransfer.ts:58](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentTransfer.ts#L58)
 
 ## Methods
 
@@ -66,7 +168,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +182,7 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:27](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentTransfer.ts#L27)
+[valueObject/PaymentTransfer.ts:69](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentTransfer.ts#L69)
 
 ***
 
@@ -100,4 +202,4 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:23](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentTransfer.ts#L23)
+[valueObject/PaymentTransfer.ts:23](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentTransfer.ts#L23)

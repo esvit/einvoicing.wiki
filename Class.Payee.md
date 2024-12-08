@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,109 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### additionalIdentifiers
+
+#### Get Signature
+
+> **get** **additionalIdentifiers**(): `string`[]
+
+Get the additional identifiers.
+
+##### Returns
+
+`string`[]
+
+#### Set Signature
+
+> **set** **additionalIdentifiers**(`value`): `void`
+
+Set the additional identifiers.
+
+##### Parameters
+
+###### value
+
+`string`[]
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payee.ts:53](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payee.ts#L53)
+
+***
+
+### companyId
+
+#### Get Signature
+
+> **get** **companyId**(): `string`
+
+Get the company ID.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **companyId**(`value`): `void`
+
+Set the company ID.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payee.ts:39](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payee.ts#L39)
+
+***
+
+### name
+
+#### Get Signature
+
+> **get** **name**(): `string`
+
+Get the payee name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **name**(`value`): `void`
+
+Set the payee name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payee.ts:25](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payee.ts#L25)
 
 ## Methods
 
@@ -66,7 +168,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +182,7 @@
 
 #### Defined in
 
-[valueObject/Payee.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Payee.ts#L22)
+[valueObject/Payee.ts:64](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payee.ts#L64)
 
 ***
 
@@ -100,4 +202,4 @@
 
 #### Defined in
 
-[valueObject/Payee.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Payee.ts#L18)
+[valueObject/Payee.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payee.ts#L18)

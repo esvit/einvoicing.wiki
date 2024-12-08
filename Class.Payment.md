@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,245 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### card
+
+#### Get Signature
+
+> **get** **card**(): [`PaymentCard`](../wiki/Class.PaymentCard)
+
+Get the payment card.
+
+##### Returns
+
+[`PaymentCard`](../wiki/Class.PaymentCard)
+
+#### Set Signature
+
+> **set** **card**(`value`): `void`
+
+Set the payment card.
+
+##### Parameters
+
+###### value
+
+[`PaymentCard`](../wiki/Class.PaymentCard)
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:101](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L101)
+
+***
+
+### id
+
+#### Get Signature
+
+> **get** **id**(): `string`
+
+Get the payment ID.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **id**(`value`): `void`
+
+Set the payment ID.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:87](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L87)
+
+***
+
+### mandate
+
+#### Get Signature
+
+> **get** **mandate**(): [`PaymentMandate`](../wiki/Class.PaymentMandate)
+
+Get the payment mandate.
+
+##### Returns
+
+[`PaymentMandate`](../wiki/Class.PaymentMandate)
+
+#### Set Signature
+
+> **set** **mandate**(`value`): `void`
+
+Set the payment mandate.
+
+##### Parameters
+
+###### value
+
+[`PaymentMandate`](../wiki/Class.PaymentMandate)
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:129](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L129)
+
+***
+
+### meansCode
+
+#### Get Signature
+
+> **get** **meansCode**(): `string`
+
+Get the payment means code.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **meansCode**(`value`): `void`
+
+Set the payment means code.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:59](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L59)
+
+***
+
+### meansName
+
+#### Get Signature
+
+> **get** **meansName**(): `string`
+
+Get the payment means name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **meansName**(`value`): `void`
+
+Set the payment means name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:73](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L73)
+
+***
+
+### terms
+
+#### Get Signature
+
+> **get** **terms**(): `string`
+
+Get the payment terms.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **terms**(`value`): `void`
+
+Set the payment terms.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:45](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L45)
+
+***
+
+### transfer
+
+#### Get Signature
+
+> **get** **transfer**(): [`PaymentTransfer`](../wiki/Class.PaymentTransfer)
+
+Get the payment transfer.
+
+##### Returns
+
+[`PaymentTransfer`](../wiki/Class.PaymentTransfer)
+
+#### Set Signature
+
+> **set** **transfer**(`value`): `void`
+
+Set the payment transfer.
+
+##### Parameters
+
+###### value
+
+[`PaymentTransfer`](../wiki/Class.PaymentTransfer)
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/Payment.ts:115](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L115)
 
 ## Methods
 
@@ -66,7 +304,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +318,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:42](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Payment.ts#L42)
+[valueObject/Payment.ts:140](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L140)
 
 ***
 
@@ -100,4 +338,4 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:38](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/Payment.ts#L38)
+[valueObject/Payment.ts:38](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L38)

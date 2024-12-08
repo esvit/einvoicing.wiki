@@ -6,6 +6,10 @@
 
 - [`ValueObject`](../wiki/Class.ValueObject)\<[`IPaymentCard`](../wiki/Interface.IPaymentCard)\>
 
+## Implements
+
+- [`IPaymentCard`](../wiki/Interface.IPaymentCard)
+
 ## Constructors
 
 ### new PaymentCard()
@@ -28,7 +32,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +46,121 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### holder
+
+#### Get Signature
+
+> **get** **holder**(): `string`
+
+Get the card holder name.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **holder**(`value`): `void`
+
+Set the card holder name.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IPaymentCard`](../wiki/Interface.IPaymentCard).[`holder`](../wiki/Interface.IPaymentCard#holder)
+
+#### Defined in
+
+[valueObject/PaymentCard.ts:58](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentCard.ts#L58)
+
+***
+
+### network
+
+#### Get Signature
+
+> **get** **network**(): `string`
+
+Get the card network.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **network**(`value`): `void`
+
+Set the card network.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IPaymentCard`](../wiki/Interface.IPaymentCard).[`network`](../wiki/Interface.IPaymentCard#network)
+
+#### Defined in
+
+[valueObject/PaymentCard.ts:44](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentCard.ts#L44)
+
+***
+
+### pan
+
+#### Get Signature
+
+> **get** **pan**(): `string`
+
+Get the card PAN.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **pan**(`value`): `void`
+
+Set the card PAN.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IPaymentCard`](../wiki/Interface.IPaymentCard).[`pan`](../wiki/Interface.IPaymentCard#pan)
+
+#### Defined in
+
+[valueObject/PaymentCard.ts:30](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentCard.ts#L30)
 
 ## Methods
 
@@ -66,7 +184,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +198,7 @@
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:27](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentCard.ts#L27)
+[valueObject/PaymentCard.ts:69](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentCard.ts#L69)
 
 ***
 
@@ -100,4 +218,4 @@
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:23](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/PaymentCard.ts#L23)
+[valueObject/PaymentCard.ts:23](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/PaymentCard.ts#L23)

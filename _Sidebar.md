@@ -4,6 +4,7 @@
 
 - [AbstractReader](../wiki/Class.AbstractReader)
 - [AbstractRuleset](../wiki/Class.AbstractRuleset)
+- [AbstractWriter](../wiki/Class.AbstractWriter)
 - [Address](../wiki/Class.Address)
 - [AllowanceCharge](../wiki/Class.AllowanceCharge)
 - [Attachment](../wiki/Class.Attachment)
@@ -31,6 +32,7 @@
 - [Tax](../wiki/Class.Tax)
 - [TaxId](../wiki/Class.TaxId)
 - [UblReader](../wiki/Class.UblReader)
+- [UblWriter](../wiki/Class.UblWriter)
 - [ValueObject](../wiki/Class.ValueObject)
 
 ### Interfaces

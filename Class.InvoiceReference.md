@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,75 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L16)
+
+## Accessors
+
+### id
+
+#### Get Signature
+
+> **get** **id**(): `string`
+
+Get the invoice reference ID.
+
+##### Returns
+
+`string`
+
+#### Set Signature
+
+> **set** **id**(`value`): `void`
+
+Set the invoice reference ID.
+
+##### Parameters
+
+###### value
+
+`string`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/InvoiceReference.ts:25](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/InvoiceReference.ts#L25)
+
+***
+
+### issueDate
+
+#### Get Signature
+
+> **get** **issueDate**(): [`DateOnly`](../wiki/Class.DateOnly)
+
+Get the issue date.
+
+##### Returns
+
+[`DateOnly`](../wiki/Class.DateOnly)
+
+#### Set Signature
+
+> **set** **issueDate**(`value`): `void`
+
+Set the issue date.
+
+##### Parameters
+
+###### value
+
+[`DateOnly`](../wiki/Class.DateOnly)
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[valueObject/InvoiceReference.ts:39](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/InvoiceReference.ts#L39)
 
 ## Methods
 
@@ -66,7 +134,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -80,7 +148,7 @@
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/InvoiceReference.ts#L22)
+[valueObject/InvoiceReference.ts:50](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/InvoiceReference.ts#L50)
 
 ***
 
@@ -100,4 +168,4 @@
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:18](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/valueObject/InvoiceReference.ts#L18)
+[valueObject/InvoiceReference.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/InvoiceReference.ts#L18)

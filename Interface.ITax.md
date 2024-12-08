@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:21](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L21)
+[interface/ITax.ts:21](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L21)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:20](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L20)
+[interface/ITax.ts:20](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L20)
 
 ***
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:24](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L24)
+[interface/ITax.ts:24](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L24)
 
 ***
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:22](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L22)
+[interface/ITax.ts:22](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L22)
 
 ***
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:23](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L23)
+[interface/ITax.ts:23](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L23)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[interface/ITax.ts:25](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L25)
+[interface/ITax.ts:25](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L25)
 
 ***
 
@@ -70,4 +70,4 @@
 
 #### Defined in
 
-[interface/ITax.ts:26](https://github.com/esvit/einvoicing/blob/d4bae26e317035ae62a1c08d330d3d2a2a82012d/src/interface/ITax.ts#L26)
+[interface/ITax.ts:26](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/interface/ITax.ts#L26)
