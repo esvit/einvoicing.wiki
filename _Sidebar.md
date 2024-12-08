@@ -1,0 +1,55 @@
+## API
+
+### Classes
+
+- [AbstractReader](../wiki/Class.AbstractReader)
+- [AbstractRuleset](../wiki/Class.AbstractRuleset)
+- [Address](../wiki/Class.Address)
+- [AllowanceCharge](../wiki/Class.AllowanceCharge)
+- [Attachment](../wiki/Class.Attachment)
+- [Attribute](../wiki/Class.Attribute)
+- [BinaryObject](../wiki/Class.BinaryObject)
+- [CurrencyCode](../wiki/Class.CurrencyCode)
+- [DateOnly](../wiki/Class.DateOnly)
+- [Delivery](../wiki/Class.Delivery)
+- [Document](../wiki/Class.Document)
+- [DocumentId](../wiki/Class.DocumentId)
+- [DocumentLine](../wiki/Class.DocumentLine)
+- [DocumentLineId](../wiki/Class.DocumentLineId)
+- [DocumentType](../wiki/Class.DocumentType)
+- [Identifier](../wiki/Class.Identifier)
+- [InvoiceReference](../wiki/Class.InvoiceReference)
+- [Party](../wiki/Class.Party)
+- [Payee](../wiki/Class.Payee)
+- [Payment](../wiki/Class.Payment)
+- [PaymentCard](../wiki/Class.PaymentCard)
+- [PaymentMandate](../wiki/Class.PaymentMandate)
+- [PaymentTransfer](../wiki/Class.PaymentTransfer)
+- [PeppolRuleset](../wiki/Class.PeppolRuleset)
+- [Tax](../wiki/Class.Tax)
+- [TaxId](../wiki/Class.TaxId)
+- [UblReader](../wiki/Class.UblReader)
+
+### Interfaces
+
+- [IAddress](../wiki/Interface.IAddress)
+- [IAllowanceCharge](../wiki/Interface.IAllowanceCharge)
+- [IAttachment](../wiki/Interface.IAttachment)
+- [IAttribute](../wiki/Interface.IAttribute)
+- [IBinaryObject](../wiki/Interface.IBinaryObject)
+- [IDelivery](../wiki/Interface.IDelivery)
+- [IDocument](../wiki/Interface.IDocument)
+- [IDocumentLine](../wiki/Interface.IDocumentLine)
+- [IIdentifier](../wiki/Interface.IIdentifier)
+- [IInvoiceReference](../wiki/Interface.IInvoiceReference)
+- [IParty](../wiki/Interface.IParty)
+- [IPayee](../wiki/Interface.IPayee)
+- [IPayment](../wiki/Interface.IPayment)
+- [IPaymentCard](../wiki/Interface.IPaymentCard)
+- [IPaymentMandate](../wiki/Interface.IPaymentMandate)
+- [IPaymentTransfer](../wiki/Interface.IPaymentTransfer)
+- [ITax](../wiki/Interface.ITax)
+
+### Functions
+
+- [getRuleset](../wiki/Function.getRuleset)
