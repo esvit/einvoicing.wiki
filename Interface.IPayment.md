@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:27](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L27)
+[valueObject/Payment.ts:27](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L27)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:24](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L24)
+[valueObject/Payment.ts:24](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L24)
 
 ***
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:33](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L33)
+[valueObject/Payment.ts:33](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L33)
 
 ***
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L18)
+[valueObject/Payment.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L18)
 
 ***
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:21](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L21)
+[valueObject/Payment.ts:21](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L21)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:15](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L15)
+[valueObject/Payment.ts:15](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L15)
 
 ***
 
@@ -70,4 +70,4 @@
 
 #### Defined in
 
-[valueObject/Payment.ts:30](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/valueObject/Payment.ts#L30)
+[valueObject/Payment.ts:30](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Payment.ts#L30)

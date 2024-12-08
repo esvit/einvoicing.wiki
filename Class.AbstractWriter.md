@@ -34,4 +34,4 @@
 
 #### Defined in
 
-[writers/AbstractWriter.ts:12](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/writers/AbstractWriter.ts#L12)
+[writers/AbstractWriter.ts:12](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/writers/AbstractWriter.ts#L12)

@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/Entity.ts#L18)
+[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/Entity.ts#L18)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/Entity.ts#L15)
+[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/Entity.ts#L15)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/Entity.ts#L16)
+[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/Entity.ts#L16)
 
 ## Accessors
 
@@ -94,7 +94,7 @@ Set the currency.
 
 #### Defined in
 
-[entity/Tax.ts:35](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L35)
+[entity/Tax.ts:35](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L35)
 
 ***
 
@@ -132,7 +132,7 @@ Set the tax ID.
 
 #### Defined in
 
-[entity/Tax.ts:21](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L21)
+[entity/Tax.ts:21](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L21)
 
 ***
 
@@ -166,7 +166,7 @@ Set the percent.
 
 #### Defined in
 
-[entity/Tax.ts:77](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L77)
+[entity/Tax.ts:77](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L77)
 
 ***
 
@@ -200,7 +200,7 @@ Set the taxable amount.
 
 #### Defined in
 
-[entity/Tax.ts:49](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L49)
+[entity/Tax.ts:49](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L49)
 
 ***
 
@@ -234,7 +234,7 @@ Set the tax amount.
 
 #### Defined in
 
-[entity/Tax.ts:63](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L63)
+[entity/Tax.ts:63](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L63)
 
 ***
 
@@ -268,7 +268,7 @@ Set the tax exemption reason.
 
 #### Defined in
 
-[entity/Tax.ts:91](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L91)
+[entity/Tax.ts:91](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L91)
 
 ***
 
@@ -302,7 +302,7 @@ Set the tax exemption reason code.
 
 #### Defined in
 
-[entity/Tax.ts:105](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L105)
+[entity/Tax.ts:105](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L105)
 
 ## Methods
 
@@ -326,7 +326,7 @@ Set the tax exemption reason code.
 
 #### Defined in
 
-[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/Entity.ts#L27)
+[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/Entity.ts#L27)
 
 ***
 
@@ -344,7 +344,7 @@ Set the tax exemption reason code.
 
 #### Defined in
 
-[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/base/Entity.ts#L51)
+[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/Entity.ts#L51)
 
 ***
 
@@ -362,7 +362,7 @@ Set the tax exemption reason code.
 
 #### Defined in
 
-[entity/Tax.ts:116](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L116)
+[entity/Tax.ts:116](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L116)
 
 ***
 
@@ -382,4 +382,4 @@ Set the tax exemption reason code.
 
 #### Defined in
 
-[entity/Tax.ts:14](https://github.com/esvit/einvoicing/blob/a07a6d9c6740442eaf92a9d23b7cce27cc1d8b3b/src/entity/Tax.ts#L14)
+[entity/Tax.ts:14](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/entity/Tax.ts#L14)
