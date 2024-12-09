@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L16)
 
 ## Methods
 
@@ -72,7 +72,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -86,7 +86,7 @@
 
 #### Defined in
 
-[valueObject/CurrencyCode.ts:17](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/CurrencyCode.ts#L17)
+[valueObject/CurrencyCode.ts:17](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/CurrencyCode.ts#L17)
 
 ***
 
@@ -106,4 +106,4 @@
 
 #### Defined in
 
-[valueObject/CurrencyCode.ts:13](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/CurrencyCode.ts#L13)
+[valueObject/CurrencyCode.ts:13](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/CurrencyCode.ts#L13)

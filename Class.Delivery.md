@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -84,7 +84,7 @@ Set the delivery postal address.
 
 #### Defined in
 
-[valueObject/Delivery.ts:77](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L77)
+[valueObject/Delivery.ts:77](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L77)
 
 ***
 
@@ -122,7 +122,7 @@ Set the actual delivery date.
 
 #### Defined in
 
-[valueObject/Delivery.ts:49](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L49)
+[valueObject/Delivery.ts:49](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L49)
 
 ***
 
@@ -160,7 +160,7 @@ Set the delivery location identifier.
 
 #### Defined in
 
-[valueObject/Delivery.ts:63](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L63)
+[valueObject/Delivery.ts:63](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L63)
 
 ***
 
@@ -198,7 +198,7 @@ Set the delivery name.
 
 #### Defined in
 
-[valueObject/Delivery.ts:35](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L35)
+[valueObject/Delivery.ts:35](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L35)
 
 ## Methods
 
@@ -222,7 +222,7 @@ Set the delivery name.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -236,7 +236,7 @@ Set the delivery name.
 
 #### Defined in
 
-[valueObject/Delivery.ts:88](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L88)
+[valueObject/Delivery.ts:88](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L88)
 
 ***
 
@@ -256,4 +256,4 @@ Set the delivery name.
 
 #### Defined in
 
-[valueObject/Delivery.ts:28](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Delivery.ts#L28)
+[valueObject/Delivery.ts:28](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/valueObject/Delivery.ts#L28)
