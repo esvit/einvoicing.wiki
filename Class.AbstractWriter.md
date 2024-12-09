@@ -34,4 +34,28 @@
 
 #### Defined in
 
-[writers/AbstractWriter.ts:12](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/writers/AbstractWriter.ts#L12)
+[writers/AbstractWriter.ts:13](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/writers/AbstractWriter.ts#L13)
+
+***
+
+### writeToFile()
+
+> **writeToFile**(`document`, `filename`): `Promise`\<`void`\>
+
+#### Parameters
+
+##### document
+
+[`Document`](../wiki/Class.Document)
+
+##### filename
+
+`string`
+
+#### Returns
+
+`Promise`\<`void`\>
+
+#### Defined in
+
+[writers/AbstractWriter.ts:15](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/writers/AbstractWriter.ts#L15)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the invoice reference ID.
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:25](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/InvoiceReference.ts#L25)
+[valueObject/InvoiceReference.ts:25](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/InvoiceReference.ts#L25)
 
 ***
 
@@ -110,7 +110,7 @@ Set the issue date.
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:39](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/InvoiceReference.ts#L39)
+[valueObject/InvoiceReference.ts:39](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/InvoiceReference.ts#L39)
 
 ## Methods
 
@@ -134,7 +134,7 @@ Set the issue date.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -148,7 +148,7 @@ Set the issue date.
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:50](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/InvoiceReference.ts#L50)
+[valueObject/InvoiceReference.ts:50](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/InvoiceReference.ts#L50)
 
 ***
 
@@ -168,4 +168,4 @@ Set the issue date.
 
 #### Defined in
 
-[valueObject/InvoiceReference.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/InvoiceReference.ts#L18)
+[valueObject/InvoiceReference.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/InvoiceReference.ts#L18)

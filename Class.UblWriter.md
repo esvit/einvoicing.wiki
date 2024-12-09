@@ -42,4 +42,32 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:14](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/writers/UblWriter.ts#L14)
+[writers/UblWriter.ts:14](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/writers/UblWriter.ts#L14)
+
+***
+
+### writeToFile()
+
+> **writeToFile**(`document`, `filename`): `Promise`\<`void`\>
+
+#### Parameters
+
+##### document
+
+[`Document`](../wiki/Class.Document)
+
+##### filename
+
+`string`
+
+#### Returns
+
+`Promise`\<`void`\>
+
+#### Inherited from
+
+[`AbstractWriter`](../wiki/Class.AbstractWriter).[`writeToFile`](../wiki/Class.AbstractWriter#writetofile)
+
+#### Defined in
+
+[writers/AbstractWriter.ts:15](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/writers/AbstractWriter.ts#L15)

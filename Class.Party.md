@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the additional identifiers.
 
 #### Defined in
 
-[valueObject/Party.ts:161](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L161)
+[valueObject/Party.ts:161](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L161)
 
 ***
 
@@ -110,7 +110,7 @@ Set the address.
 
 #### Defined in
 
-[valueObject/Party.ts:49](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L49)
+[valueObject/Party.ts:49](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L49)
 
 ***
 
@@ -144,7 +144,7 @@ Set the company ID.
 
 #### Defined in
 
-[valueObject/Party.ts:77](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L77)
+[valueObject/Party.ts:77](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L77)
 
 ***
 
@@ -178,7 +178,7 @@ Set the company legal form.
 
 #### Defined in
 
-[valueObject/Party.ts:105](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L105)
+[valueObject/Party.ts:105](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L105)
 
 ***
 
@@ -212,7 +212,7 @@ Set the contact email.
 
 #### Defined in
 
-[valueObject/Party.ts:133](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L133)
+[valueObject/Party.ts:133](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L133)
 
 ***
 
@@ -246,7 +246,7 @@ Set the contact name.
 
 #### Defined in
 
-[valueObject/Party.ts:119](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L119)
+[valueObject/Party.ts:119](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L119)
 
 ***
 
@@ -280,7 +280,7 @@ Set the contact phone.
 
 #### Defined in
 
-[valueObject/Party.ts:147](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L147)
+[valueObject/Party.ts:147](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L147)
 
 ***
 
@@ -314,7 +314,7 @@ Set the endpoint ID.
 
 #### Defined in
 
-[valueObject/Party.ts:35](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L35)
+[valueObject/Party.ts:35](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L35)
 
 ***
 
@@ -348,7 +348,7 @@ Set the legal name.
 
 #### Defined in
 
-[valueObject/Party.ts:63](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L63)
+[valueObject/Party.ts:63](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L63)
 
 ***
 
@@ -396,7 +396,7 @@ Set the tax registration ID.
 
 #### Defined in
 
-[valueObject/Party.ts:189](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L189)
+[valueObject/Party.ts:189](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L189)
 
 ***
 
@@ -430,7 +430,7 @@ Set the trading name.
 
 #### Defined in
 
-[valueObject/Party.ts:91](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L91)
+[valueObject/Party.ts:91](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L91)
 
 ***
 
@@ -464,7 +464,7 @@ Set the VAT number.
 
 #### Defined in
 
-[valueObject/Party.ts:175](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L175)
+[valueObject/Party.ts:175](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L175)
 
 ## Methods
 
@@ -488,7 +488,7 @@ Set the VAT number.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -502,7 +502,7 @@ Set the VAT number.
 
 #### Defined in
 
-[valueObject/Party.ts:200](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L200)
+[valueObject/Party.ts:200](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L200)
 
 ***
 
@@ -522,4 +522,4 @@ Set the VAT number.
 
 #### Defined in
 
-[valueObject/Party.ts:28](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/Party.ts#L28)
+[valueObject/Party.ts:28](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/Party.ts#L28)

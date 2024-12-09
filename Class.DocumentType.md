@@ -4,7 +4,7 @@
 
 ## Extends
 
-- [`ValueObject`](../wiki/Class.ValueObject)\<\{ `type`: `number`; \}\>
+- [`ValueObject`](../wiki/Class.ValueObject)\<\{ `type`: `string`; \}\>
 
 ## Constructors
 
@@ -18,7 +18,7 @@
 
 ###### type
 
-`number`
+`string`
 
 #### Returns
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -40,7 +40,7 @@
 
 #### type
 
-> **type**: `number`
+> **type**: `string`
 
 #### Inherited from
 
@@ -48,41 +48,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L16)
-
-## Accessors
-
-### type
-
-#### Get Signature
-
-> **get** **type**(): `number`
-
-Get the document type.
-
-##### Returns
-
-`number`
-
-#### Set Signature
-
-> **set** **type**(`value`): `void`
-
-Set the document type.
-
-##### Parameters
-
-###### value
-
-`number`
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[valueObject/DocumentType.ts:22](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/DocumentType.ts#L22)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L16)
 
 ## Methods
 
@@ -94,7 +60,7 @@ Set the document type.
 
 ##### vo?
 
-[`ValueObject`](../wiki/Class.ValueObject)\<\{ `type`: `number`; \}\>
+[`ValueObject`](../wiki/Class.ValueObject)\<\{ `type`: `string`; \}\>
 
 #### Returns
 
@@ -106,21 +72,21 @@ Set the document type.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/base/ValueObject.ts#L22)
 
 ***
 
 ### toPrimitive()
 
-> **toPrimitive**(): `number`
+> **toPrimitive**(): `string`
 
 #### Returns
 
-`number`
+`string`
 
 #### Defined in
 
-[valueObject/DocumentType.ts:33](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/DocumentType.ts#L33)
+[valueObject/DocumentType.ts:17](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/DocumentType.ts#L17)
 
 ***
 
@@ -132,7 +98,7 @@ Set the document type.
 
 ##### type
 
-`string` | `number`
+`string`
 
 #### Returns
 
@@ -140,4 +106,4 @@ Set the document type.
 
 #### Defined in
 
-[valueObject/DocumentType.ts:13](https://github.com/esvit/einvoicing/blob/4bbaa7c17eec8c9bec95f4feca80bc482b5a57ee/src/valueObject/DocumentType.ts#L13)
+[valueObject/DocumentType.ts:13](https://github.com/esvit/einvoicing/blob/a377dd90c7b5340cf44c8d9032f921bb53991991/src/valueObject/DocumentType.ts#L13)
