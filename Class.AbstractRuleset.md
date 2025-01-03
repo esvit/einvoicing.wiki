@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[ruleset/AbstractRuleset.ts:25](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/ruleset/AbstractRuleset.ts#L25)
+[ruleset/AbstractRuleset.ts:25](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/AbstractRuleset.ts#L25)
 
 ## Methods
 
@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[ruleset/AbstractRuleset.ts:23](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/ruleset/AbstractRuleset.ts#L23)
+[ruleset/AbstractRuleset.ts:23](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/AbstractRuleset.ts#L23)
 
 ***
 
@@ -64,4 +64,4 @@
 
 #### Defined in
 
-[ruleset/AbstractRuleset.ts:27](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/ruleset/AbstractRuleset.ts#L27)
+[ruleset/AbstractRuleset.ts:27](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/AbstractRuleset.ts#L27)

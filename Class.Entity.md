@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L18)
+[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L18)
 
 ## Properties
 
@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L15)
+[base/Entity.ts:15](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L15)
 
 ***
 
@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L16)
+[base/Entity.ts:16](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L16)
 
 ## Accessors
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[base/Entity.ts:43](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L43)
+[base/Entity.ts:43](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L43)
 
 ## Methods
 
@@ -94,7 +94,7 @@
 
 #### Defined in
 
-[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L27)
+[base/Entity.ts:27](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L27)
 
 ***
 
@@ -108,7 +108,7 @@
 
 #### Defined in
 
-[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L51)
+[base/Entity.ts:51](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L51)
 
 ***
 
@@ -122,4 +122,4 @@
 
 #### Defined in
 
-[base/Entity.ts:47](https://github.com/esvit/einvoicing/blob/324597ecef091c74dffffb6fe4368ac043b92953/src/base/Entity.ts#L47)
+[base/Entity.ts:47](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/base/Entity.ts#L47)
