@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the content.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:62](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L62)
+[valueObject/BinaryObject.ts:62](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L62)
 
 ***
 
@@ -110,7 +110,7 @@ Set the filename.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:48](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L48)
+[valueObject/BinaryObject.ts:48](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L48)
 
 ***
 
@@ -144,7 +144,7 @@ Set the MIME code.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:34](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L34)
+[valueObject/BinaryObject.ts:34](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L34)
 
 ## Methods
 
@@ -168,7 +168,7 @@ Set the MIME code.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -182,7 +182,7 @@ Set the MIME code.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:73](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L73)
+[valueObject/BinaryObject.ts:73](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L73)
 
 ***
 
@@ -202,7 +202,7 @@ Set the MIME code.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:17](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L17)
+[valueObject/BinaryObject.ts:17](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L17)
 
 ***
 
@@ -222,4 +222,4 @@ Set the MIME code.
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:21](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/BinaryObject.ts#L21)
+[valueObject/BinaryObject.ts:21](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/BinaryObject.ts#L21)

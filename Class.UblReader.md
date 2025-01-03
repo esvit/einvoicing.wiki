@@ -42,7 +42,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:457](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L457)
+[readers/UblReader.ts:457](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L457)
 
 ***
 
@@ -66,7 +66,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:489](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L489)
+[readers/UblReader.ts:489](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L489)
 
 ***
 
@@ -86,7 +86,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:477](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L477)
+[readers/UblReader.ts:477](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L477)
 
 ***
 
@@ -106,7 +106,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:372](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L372)
+[readers/UblReader.ts:372](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L372)
 
 ***
 
@@ -134,7 +134,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:527](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L527)
+[readers/UblReader.ts:527](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L527)
 
 ***
 
@@ -154,7 +154,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:310](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L310)
+[readers/UblReader.ts:310](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L310)
 
 ***
 
@@ -174,7 +174,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:353](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L353)
+[readers/UblReader.ts:353](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L353)
 
 ***
 
@@ -194,7 +194,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:392](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L392)
+[readers/UblReader.ts:392](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L392)
 
 ***
 
@@ -222,7 +222,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:517](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L517)
+[readers/UblReader.ts:517](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L517)
 
 ***
 
@@ -246,7 +246,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:49](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L49)
+[readers/UblReader.ts:49](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/UblReader.ts#L49)
 
 ***
 
@@ -270,4 +270,4 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/AbstractReader.ts:14](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/AbstractReader.ts#L14)
+[readers/AbstractReader.ts:14](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/readers/AbstractReader.ts#L14)
