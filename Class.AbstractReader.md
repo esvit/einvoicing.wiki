@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[readers/AbstractReader.ts:13](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/AbstractReader.ts#L13)
+[readers/AbstractReader.ts:12](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/AbstractReader.ts#L12)
 
 ***
 
@@ -54,4 +54,4 @@
 
 #### Defined in
 
-[readers/AbstractReader.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/AbstractReader.ts#L15)
+[readers/AbstractReader.ts:14](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/AbstractReader.ts#L14)

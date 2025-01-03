@@ -42,7 +42,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:313](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L313)
+[readers/UblReader.ts:457](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L457)
 
 ***
 
@@ -66,7 +66,27 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:333](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L333)
+[readers/UblReader.ts:489](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L489)
+
+***
+
+### contactFromXmlNode()
+
+> **contactFromXmlNode**(`node`): `Contact`
+
+#### Parameters
+
+##### node
+
+`any`
+
+#### Returns
+
+`Contact`
+
+#### Defined in
+
+[readers/UblReader.ts:477](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L477)
 
 ***
 
@@ -86,7 +106,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:257](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L257)
+[readers/UblReader.ts:372](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L372)
 
 ***
 
@@ -114,7 +134,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:366](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L366)
+[readers/UblReader.ts:527](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L527)
 
 ***
 
@@ -134,7 +154,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:203](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L203)
+[readers/UblReader.ts:310](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L310)
 
 ***
 
@@ -154,7 +174,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:242](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L242)
+[readers/UblReader.ts:353](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L353)
 
 ***
 
@@ -174,7 +194,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:269](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L269)
+[readers/UblReader.ts:392](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L392)
 
 ***
 
@@ -202,7 +222,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:356](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L356)
+[readers/UblReader.ts:517](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L517)
 
 ***
 
@@ -226,7 +246,7 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/UblReader.ts:41](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/UblReader.ts#L41)
+[readers/UblReader.ts:49](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/UblReader.ts#L49)
 
 ***
 
@@ -250,4 +270,4 @@ https://docs.peppol.eu/poacc/billing/3.0/2024-Q2/syntax/ubl-invoice/tree/
 
 #### Defined in
 
-[readers/AbstractReader.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/readers/AbstractReader.ts#L15)
+[readers/AbstractReader.ts:14](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/readers/AbstractReader.ts#L14)

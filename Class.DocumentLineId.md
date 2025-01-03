@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:17](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L17)
+[base/EntityId.ts:17](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L17)
 
 ## Properties
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:14](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L14)
+[base/EntityId.ts:14](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L14)
 
 ***
 
@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L15)
+[base/EntityId.ts:15](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L15)
 
 ***
 
@@ -74,7 +74,7 @@
 
 #### Defined in
 
-[interface/IDocumentLine.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/interface/IDocumentLine.ts#L16)
+[interface/IDocumentLine.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/interface/IDocumentLine.ts#L18)
 
 ## Accessors
 
@@ -94,7 +94,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:31](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L31)
+[base/EntityId.ts:34](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L34)
 
 ## Methods
 
@@ -118,7 +118,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:65](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L65)
+[base/EntityId.ts:70](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L70)
 
 ***
 
@@ -142,7 +142,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:43](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L43)
+[base/EntityId.ts:46](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L46)
 
 ***
 
@@ -160,7 +160,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:35](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L35)
+[base/EntityId.ts:38](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L38)
 
 ***
 
@@ -178,7 +178,7 @@
 
 #### Defined in
 
-[base/EntityId.ts:57](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L57)
+[base/EntityId.ts:62](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L62)
 
 ***
 
@@ -196,4 +196,4 @@
 
 #### Defined in
 
-[base/EntityId.ts:61](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/EntityId.ts#L61)
+[base/EntityId.ts:66](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/EntityId.ts#L66)

@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/Attachment.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L15)
+[valueObject/Attachment.ts:17](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L17)
 
 ***
 
@@ -20,7 +20,17 @@
 
 #### Defined in
 
-[valueObject/Attachment.ts:13](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L13)
+[valueObject/Attachment.ts:15](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L15)
+
+***
+
+### documentTypeCode?
+
+> `optional` **documentTypeCode**: `number`
+
+#### Defined in
+
+[valueObject/Attachment.ts:14](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L14)
 
 ***
 
@@ -30,14 +40,14 @@
 
 #### Defined in
 
-[valueObject/Attachment.ts:14](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L14)
+[valueObject/Attachment.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L16)
 
 ***
 
 ### id?
 
-> `optional` **id**: `string`
+> `optional` **id**: [`Identifier`](../wiki/Class.Identifier)
 
 #### Defined in
 
-[valueObject/Attachment.ts:12](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L12)
+[valueObject/Attachment.ts:13](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L13)

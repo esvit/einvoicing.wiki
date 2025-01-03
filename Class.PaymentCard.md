@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -84,7 +84,7 @@ Set the card holder name.
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:58](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L58)
+[valueObject/PaymentCard.ts:60](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentCard.ts#L60)
 
 ***
 
@@ -122,7 +122,7 @@ Set the card network.
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:44](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L44)
+[valueObject/PaymentCard.ts:46](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentCard.ts#L46)
 
 ***
 
@@ -160,7 +160,7 @@ Set the card PAN.
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:30](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L30)
+[valueObject/PaymentCard.ts:32](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentCard.ts#L32)
 
 ## Methods
 
@@ -184,7 +184,7 @@ Set the card PAN.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -198,7 +198,7 @@ Set the card PAN.
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:69](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L69)
+[valueObject/PaymentCard.ts:71](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentCard.ts#L71)
 
 ***
 
@@ -218,4 +218,4 @@ Set the card PAN.
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:23](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L23)
+[valueObject/PaymentCard.ts:25](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentCard.ts#L25)

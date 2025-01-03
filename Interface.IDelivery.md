@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/Delivery.ts:23](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Delivery.ts#L23)
+[valueObject/Delivery.ts:24](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Delivery.ts#L24)
 
 ***
 
@@ -20,17 +20,17 @@
 
 #### Defined in
 
-[valueObject/Delivery.ts:17](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Delivery.ts#L17)
+[valueObject/Delivery.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Delivery.ts#L18)
 
 ***
 
 ### locationId?
 
-> `optional` **locationId**: `string`
+> `optional` **locationId**: [`Identifier`](../wiki/Class.Identifier)
 
 #### Defined in
 
-[valueObject/Delivery.ts:20](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Delivery.ts#L20)
+[valueObject/Delivery.ts:21](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Delivery.ts#L21)
 
 ***
 
@@ -40,4 +40,4 @@
 
 #### Defined in
 
-[valueObject/Delivery.ts:14](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Delivery.ts#L14)
+[valueObject/Delivery.ts:15](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Delivery.ts#L15)

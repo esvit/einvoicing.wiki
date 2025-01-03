@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the identifier ID.
 
 #### Defined in
 
-[valueObject/Identifier.ts:24](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Identifier.ts#L24)
+[valueObject/Identifier.ts:23](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Identifier.ts#L23)
 
 ***
 
@@ -110,7 +110,7 @@ Set the identifier scheme.
 
 #### Defined in
 
-[valueObject/Identifier.ts:38](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Identifier.ts#L38)
+[valueObject/Identifier.ts:37](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Identifier.ts#L37)
 
 ## Methods
 
@@ -134,21 +134,25 @@ Set the identifier scheme.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L22)
 
 ***
 
 ### toPrimitive()
 
-> **toPrimitive**(): [`IIdentifier`](../wiki/Interface.IIdentifier)
+> **toPrimitive**(): `object`
 
 #### Returns
 
-[`IIdentifier`](../wiki/Interface.IIdentifier)
+`object`
+
+##### #text
+
+> **#text**: `string`
 
 #### Defined in
 
-[valueObject/Identifier.ts:49](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Identifier.ts#L49)
+[valueObject/Identifier.ts:48](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Identifier.ts#L48)
 
 ***
 
@@ -168,4 +172,4 @@ Set the identifier scheme.
 
 #### Defined in
 
-[valueObject/Identifier.ts:17](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Identifier.ts#L17)
+[valueObject/Identifier.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Identifier.ts#L16)

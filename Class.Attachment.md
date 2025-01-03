@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -84,7 +84,7 @@ Set the content.
 
 #### Defined in
 
-[valueObject/Attachment.ts:69](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L69)
+[valueObject/Attachment.ts:87](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L87)
 
 ***
 
@@ -122,7 +122,45 @@ Set the attachment description.
 
 #### Defined in
 
-[valueObject/Attachment.ts:41](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L41)
+[valueObject/Attachment.ts:59](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L59)
+
+***
+
+### documentTypeCode
+
+#### Get Signature
+
+> **get** **documentTypeCode**(): `number`
+
+Get the document type code.
+
+##### Returns
+
+`number`
+
+#### Set Signature
+
+> **set** **documentTypeCode**(`value`): `void`
+
+Set the document type code.
+
+##### Parameters
+
+###### value
+
+`number`
+
+##### Returns
+
+`void`
+
+#### Implementation of
+
+[`IAttachment`](../wiki/Interface.IAttachment).[`documentTypeCode`](../wiki/Interface.IAttachment#documenttypecode)
+
+#### Defined in
+
+[valueObject/Attachment.ts:45](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L45)
 
 ***
 
@@ -160,7 +198,7 @@ Set the external URI.
 
 #### Defined in
 
-[valueObject/Attachment.ts:55](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L55)
+[valueObject/Attachment.ts:73](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L73)
 
 ***
 
@@ -168,13 +206,13 @@ Set the external URI.
 
 #### Get Signature
 
-> **get** **id**(): `string`
+> **get** **id**(): [`Identifier`](../wiki/Class.Identifier)
 
 Get the attachment ID.
 
 ##### Returns
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 #### Set Signature
 
@@ -186,7 +224,7 @@ Set the attachment ID.
 
 ###### value
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 ##### Returns
 
@@ -198,7 +236,7 @@ Set the attachment ID.
 
 #### Defined in
 
-[valueObject/Attachment.ts:27](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L27)
+[valueObject/Attachment.ts:31](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L31)
 
 ## Methods
 
@@ -222,7 +260,7 @@ Set the attachment ID.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -236,7 +274,7 @@ Set the attachment ID.
 
 #### Defined in
 
-[valueObject/Attachment.ts:80](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L80)
+[valueObject/Attachment.ts:98](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L98)
 
 ***
 
@@ -256,4 +294,4 @@ Set the attachment ID.
 
 #### Defined in
 
-[valueObject/Attachment.ts:20](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Attachment.ts#L20)
+[valueObject/Attachment.ts:24](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Attachment.ts#L24)

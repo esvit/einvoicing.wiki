@@ -6,11 +6,11 @@
 
 ### additionalIdentifiers?
 
-> `optional` **additionalIdentifiers**: `string`[]
+> `optional` **additionalIdentifiers**: [`Identifier`](../wiki/Class.Identifier)[]
 
 #### Defined in
 
-[valueObject/Party.ts:21](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L21)
+[valueObject/Party.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L22)
 
 ***
 
@@ -20,17 +20,17 @@
 
 #### Defined in
 
-[valueObject/Party.ts:13](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L13)
+[valueObject/Party.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L16)
 
 ***
 
 ### companyId?
 
-> `optional` **companyId**: `string`
+> `optional` **companyId**: [`Identifier`](../wiki/Class.Identifier)
 
 #### Defined in
 
-[valueObject/Party.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L15)
+[valueObject/Party.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L18)
 
 ***
 
@@ -40,47 +40,27 @@
 
 #### Defined in
 
-[valueObject/Party.ts:17](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L17)
+[valueObject/Party.ts:20](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L20)
 
 ***
 
-### contactEmail?
+### contact?
 
-> `optional` **contactEmail**: `string`
-
-#### Defined in
-
-[valueObject/Party.ts:19](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L19)
-
-***
-
-### contactName?
-
-> `optional` **contactName**: `string`
+> `optional` **contact**: `Contact`
 
 #### Defined in
 
-[valueObject/Party.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L18)
-
-***
-
-### contactPhone?
-
-> `optional` **contactPhone**: `string`
-
-#### Defined in
-
-[valueObject/Party.ts:20](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L20)
+[valueObject/Party.ts:21](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L21)
 
 ***
 
 ### endpointId?
 
-> `optional` **endpointId**: `string`
+> `optional` **endpointId**: [`Identifier`](../wiki/Class.Identifier)
 
 #### Defined in
 
-[valueObject/Party.ts:12](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L12)
+[valueObject/Party.ts:15](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L15)
 
 ***
 
@@ -90,25 +70,17 @@
 
 #### Defined in
 
-[valueObject/Party.ts:14](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L14)
+[valueObject/Party.ts:17](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L17)
 
 ***
 
-### taxRegistrationId?
+### taxRegistration?
 
-> `optional` **taxRegistrationId**: `object`
-
-#### companyId?
-
-> `optional` **companyId**: `string`
-
-#### taxScheme?
-
-> `optional` **taxScheme**: `string`
+> `optional` **taxRegistration**: `TaxRegistration`[]
 
 #### Defined in
 
-[valueObject/Party.ts:23](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L23)
+[valueObject/Party.ts:23](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L23)
 
 ***
 
@@ -118,14 +90,4 @@
 
 #### Defined in
 
-[valueObject/Party.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L16)
-
-***
-
-### vatNumber?
-
-> `optional` **vatNumber**: `string`
-
-#### Defined in
-
-[valueObject/Party.ts:22](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L22)
+[valueObject/Party.ts:19](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L19)

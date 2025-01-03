@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -50,13 +50,13 @@
 
 #### Get Signature
 
-> **get** **additionalIdentifiers**(): `string`[]
+> **get** **additionalIdentifiers**(): [`Identifier`](../wiki/Class.Identifier)[]
 
 Get the additional identifiers.
 
 ##### Returns
 
-`string`[]
+[`Identifier`](../wiki/Class.Identifier)[]
 
 #### Set Signature
 
@@ -68,7 +68,7 @@ Set the additional identifiers.
 
 ###### value
 
-`string`[]
+[`Identifier`](../wiki/Class.Identifier)[]
 
 ##### Returns
 
@@ -76,7 +76,7 @@ Set the additional identifiers.
 
 #### Defined in
 
-[valueObject/Party.ts:161](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L161)
+[valueObject/Party.ts:132](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L132)
 
 ***
 
@@ -110,7 +110,7 @@ Set the address.
 
 #### Defined in
 
-[valueObject/Party.ts:49](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L49)
+[valueObject/Party.ts:48](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L48)
 
 ***
 
@@ -118,13 +118,13 @@ Set the address.
 
 #### Get Signature
 
-> **get** **companyId**(): `string`
+> **get** **companyId**(): [`Identifier`](../wiki/Class.Identifier)
 
 Get the company ID.
 
 ##### Returns
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 #### Set Signature
 
@@ -136,7 +136,7 @@ Set the company ID.
 
 ###### value
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 ##### Returns
 
@@ -144,7 +144,7 @@ Set the company ID.
 
 #### Defined in
 
-[valueObject/Party.ts:77](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L77)
+[valueObject/Party.ts:76](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L76)
 
 ***
 
@@ -178,59 +178,25 @@ Set the company legal form.
 
 #### Defined in
 
-[valueObject/Party.ts:105](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L105)
+[valueObject/Party.ts:104](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L104)
 
 ***
 
-### contactEmail
+### contact
 
 #### Get Signature
 
-> **get** **contactEmail**(): `string`
+> **get** **contact**(): `Contact`
 
-Get the contact email.
+Get the contact.
 
 ##### Returns
 
-`string`
+`Contact`
 
 #### Set Signature
 
-> **set** **contactEmail**(`value`): `void`
-
-Set the contact email.
-
-##### Parameters
-
-###### value
-
-`string`
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[valueObject/Party.ts:133](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L133)
-
-***
-
-### contactName
-
-#### Get Signature
-
-> **get** **contactName**(): `string`
-
-Get the contact name.
-
-##### Returns
-
-`string`
-
-#### Set Signature
-
-> **set** **contactName**(`value`): `void`
+> **set** **contact**(`value`): `void`
 
 Set the contact name.
 
@@ -238,7 +204,7 @@ Set the contact name.
 
 ###### value
 
-`string`
+`Contact`
 
 ##### Returns
 
@@ -246,41 +212,7 @@ Set the contact name.
 
 #### Defined in
 
-[valueObject/Party.ts:119](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L119)
-
-***
-
-### contactPhone
-
-#### Get Signature
-
-> **get** **contactPhone**(): `string`
-
-Get the contact phone.
-
-##### Returns
-
-`string`
-
-#### Set Signature
-
-> **set** **contactPhone**(`value`): `void`
-
-Set the contact phone.
-
-##### Parameters
-
-###### value
-
-`string`
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[valueObject/Party.ts:147](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L147)
+[valueObject/Party.ts:118](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L118)
 
 ***
 
@@ -288,13 +220,13 @@ Set the contact phone.
 
 #### Get Signature
 
-> **get** **endpointId**(): `string`
+> **get** **endpointId**(): [`Identifier`](../wiki/Class.Identifier)
 
 Get the endpoint ID.
 
 ##### Returns
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 #### Set Signature
 
@@ -306,7 +238,7 @@ Set the endpoint ID.
 
 ###### value
 
-`string`
+[`Identifier`](../wiki/Class.Identifier)
 
 ##### Returns
 
@@ -314,7 +246,7 @@ Set the endpoint ID.
 
 #### Defined in
 
-[valueObject/Party.ts:35](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L35)
+[valueObject/Party.ts:34](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L34)
 
 ***
 
@@ -348,47 +280,33 @@ Set the legal name.
 
 #### Defined in
 
-[valueObject/Party.ts:63](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L63)
+[valueObject/Party.ts:62](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L62)
 
 ***
 
-### taxRegistrationId
+### taxRegistration
 
 #### Get Signature
 
-> **get** **taxRegistrationId**(): `object`
+> **get** **taxRegistration**(): `TaxRegistration`[]
 
-Get the tax registration ID.
+Get the tax registration.
 
 ##### Returns
 
-`object`
-
-###### companyId?
-
-> `optional` **companyId**: `string`
-
-###### taxScheme?
-
-> `optional` **taxScheme**: `string`
+`TaxRegistration`[]
 
 #### Set Signature
 
-> **set** **taxRegistrationId**(`value`): `void`
+> **set** **taxRegistration**(`value`): `void`
 
-Set the tax registration ID.
+Set the tax registration.
 
 ##### Parameters
 
 ###### value
 
-###### companyId
-
-`string`
-
-###### taxScheme
-
-`string`
+`TaxRegistration`[]
 
 ##### Returns
 
@@ -396,7 +314,7 @@ Set the tax registration ID.
 
 #### Defined in
 
-[valueObject/Party.ts:189](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L189)
+[valueObject/Party.ts:146](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L146)
 
 ***
 
@@ -430,41 +348,7 @@ Set the trading name.
 
 #### Defined in
 
-[valueObject/Party.ts:91](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L91)
-
-***
-
-### vatNumber
-
-#### Get Signature
-
-> **get** **vatNumber**(): `string`
-
-Get the VAT number.
-
-##### Returns
-
-`string`
-
-#### Set Signature
-
-> **set** **vatNumber**(`value`): `void`
-
-Set the VAT number.
-
-##### Parameters
-
-###### value
-
-`string`
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[valueObject/Party.ts:175](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L175)
+[valueObject/Party.ts:90](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L90)
 
 ## Methods
 
@@ -488,7 +372,7 @@ Set the VAT number.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -502,7 +386,7 @@ Set the VAT number.
 
 #### Defined in
 
-[valueObject/Party.ts:200](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L200)
+[valueObject/Party.ts:157](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L157)
 
 ***
 
@@ -522,4 +406,4 @@ Set the VAT number.
 
 #### Defined in
 
-[valueObject/Party.ts:28](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/Party.ts#L28)
+[valueObject/Party.ts:27](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/Party.ts#L27)

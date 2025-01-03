@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:12](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentTransfer.ts#L12)
+[valueObject/PaymentTransfer.ts:13](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentTransfer.ts#L13)
 
 ***
 
@@ -20,14 +20,14 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentTransfer.ts#L15)
+[valueObject/PaymentTransfer.ts:16](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentTransfer.ts#L16)
 
 ***
 
 ### provider?
 
-> `optional` **provider**: `string`
+> `optional` **provider**: [`Identifier`](../wiki/Class.Identifier)
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentTransfer.ts#L18)
+[valueObject/PaymentTransfer.ts:19](https://github.com/esvit/einvoicing/blob/90d5aa1f1a6902219690a2c4c9f98fa7acdcde22/src/valueObject/PaymentTransfer.ts#L19)
