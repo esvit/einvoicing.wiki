@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[ruleset/PeppolRuleset.ts:17](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/PeppolRuleset.ts#L17)
+[ruleset/PeppolRuleset.ts:17](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/ruleset/PeppolRuleset.ts#L17)
 
 ## Methods
 
@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[ruleset/PeppolRuleset.ts:13](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/PeppolRuleset.ts#L13)
+[ruleset/PeppolRuleset.ts:13](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/ruleset/PeppolRuleset.ts#L13)
 
 ***
 
@@ -80,4 +80,4 @@
 
 #### Defined in
 
-[ruleset/AbstractRuleset.ts:27](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/ruleset/AbstractRuleset.ts#L27)
+[ruleset/AbstractRuleset.ts:27](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/ruleset/AbstractRuleset.ts#L27)

@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:18](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/valueObject/PaymentCard.ts#L18)
+[valueObject/PaymentCard.ts:18](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L18)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:15](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/valueObject/PaymentCard.ts#L15)
+[valueObject/PaymentCard.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L15)
 
 ***
 
@@ -30,4 +30,4 @@
 
 #### Defined in
 
-[valueObject/PaymentCard.ts:12](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/valueObject/PaymentCard.ts#L12)
+[valueObject/PaymentCard.ts:12](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/valueObject/PaymentCard.ts#L12)

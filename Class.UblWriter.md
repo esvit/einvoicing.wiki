@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:14](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/writers/UblWriter.ts#L14)
+[writers/UblWriter.ts:14](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/writers/UblWriter.ts#L14)
 
 ***
 
@@ -70,4 +70,4 @@
 
 #### Defined in
 
-[writers/AbstractWriter.ts:15](https://github.com/esvit/einvoicing/blob/634a3394096dbf5aa7f680dfbd6992f54306e636/src/writers/AbstractWriter.ts#L15)
+[writers/AbstractWriter.ts:15](https://github.com/esvit/einvoicing/blob/f615fc25435bf9ea1f9c4da7763f8572014a3b03/src/writers/AbstractWriter.ts#L15)
