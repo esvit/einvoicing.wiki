@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -54,7 +54,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L16)
 
 ## Methods
 
@@ -74,4 +74,4 @@
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L22)

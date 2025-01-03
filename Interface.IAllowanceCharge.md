@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:17](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L17)
+[valueObject/AllowanceCharge.ts:17](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L17)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L16)
+[valueObject/AllowanceCharge.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L16)
 
 ***
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:15](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L15)
+[valueObject/AllowanceCharge.ts:15](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L15)
 
 ***
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:12](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L12)
+[valueObject/AllowanceCharge.ts:12](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L12)
 
 ***
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:13](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L13)
+[valueObject/AllowanceCharge.ts:13](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L13)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:14](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L14)
+[valueObject/AllowanceCharge.ts:14](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L14)
 
 ***
 
@@ -70,4 +70,4 @@
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:18](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L18)
+[valueObject/AllowanceCharge.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L18)

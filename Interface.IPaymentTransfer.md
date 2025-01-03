@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:13](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/PaymentTransfer.ts#L13)
+[valueObject/PaymentTransfer.ts:13](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L13)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/PaymentTransfer.ts#L16)
+[valueObject/PaymentTransfer.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L16)
 
 ***
 
@@ -30,4 +30,4 @@
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:19](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/PaymentTransfer.ts#L19)
+[valueObject/PaymentTransfer.ts:19](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L19)

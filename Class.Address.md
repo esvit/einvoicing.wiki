@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the address lines.
 
 #### Defined in
 
-[valueObject/Address.ts:98](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L98)
+[valueObject/Address.ts:98](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L98)
 
 ***
 
@@ -110,7 +110,7 @@ Set the city name.
 
 #### Defined in
 
-[valueObject/Address.ts:56](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L56)
+[valueObject/Address.ts:56](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L56)
 
 ***
 
@@ -144,7 +144,7 @@ Set the country code.
 
 #### Defined in
 
-[valueObject/Address.ts:28](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L28)
+[valueObject/Address.ts:28](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L28)
 
 ***
 
@@ -178,7 +178,7 @@ Set the postal zone.
 
 #### Defined in
 
-[valueObject/Address.ts:70](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L70)
+[valueObject/Address.ts:70](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L70)
 
 ***
 
@@ -212,7 +212,7 @@ Set the street name.
 
 #### Defined in
 
-[valueObject/Address.ts:84](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L84)
+[valueObject/Address.ts:84](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L84)
 
 ***
 
@@ -246,7 +246,7 @@ Set the subdivision.
 
 #### Defined in
 
-[valueObject/Address.ts:42](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L42)
+[valueObject/Address.ts:42](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L42)
 
 ## Methods
 
@@ -270,7 +270,7 @@ Set the subdivision.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -284,7 +284,7 @@ Set the subdivision.
 
 #### Defined in
 
-[valueObject/Address.ts:109](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L109)
+[valueObject/Address.ts:109](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L109)
 
 ***
 
@@ -304,4 +304,4 @@ Set the subdivision.
 
 #### Defined in
 
-[valueObject/Address.ts:21](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/Address.ts#L21)
+[valueObject/Address.ts:21](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Address.ts#L21)

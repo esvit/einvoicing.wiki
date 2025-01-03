@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the amount.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:106](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L106)
+[valueObject/AllowanceCharge.ts:106](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L106)
 
 ***
 
@@ -110,7 +110,7 @@ Set the base amount.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:92](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L92)
+[valueObject/AllowanceCharge.ts:92](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L92)
 
 ***
 
@@ -144,7 +144,7 @@ Set the factor amount.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:78](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L78)
+[valueObject/AllowanceCharge.ts:78](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L78)
 
 ***
 
@@ -178,7 +178,7 @@ Set whether it is a charge.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:36](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L36)
+[valueObject/AllowanceCharge.ts:36](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L36)
 
 ***
 
@@ -194,7 +194,7 @@ Set whether it is a charge.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:29](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L29)
+[valueObject/AllowanceCharge.ts:29](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L29)
 
 ***
 
@@ -228,7 +228,7 @@ Set the reason code.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:50](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L50)
+[valueObject/AllowanceCharge.ts:50](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L50)
 
 ***
 
@@ -262,7 +262,7 @@ Set the reason text.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:64](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L64)
+[valueObject/AllowanceCharge.ts:64](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L64)
 
 ***
 
@@ -296,7 +296,7 @@ Set the tax.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:120](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L120)
+[valueObject/AllowanceCharge.ts:120](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L120)
 
 ## Methods
 
@@ -320,7 +320,7 @@ Set the tax.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -334,7 +334,7 @@ Set the tax.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:131](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L131)
+[valueObject/AllowanceCharge.ts:131](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L131)
 
 ***
 
@@ -354,4 +354,4 @@ Set the tax.
 
 #### Defined in
 
-[valueObject/AllowanceCharge.ts:22](https://github.com/esvit/einvoicing/blob/182739ddca165a7758b82ec054d1f94ef62615cd/src/valueObject/AllowanceCharge.ts#L22)
+[valueObject/AllowanceCharge.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/AllowanceCharge.ts#L22)
