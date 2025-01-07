@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/Attribute.ts:11](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Attribute.ts#L11)
+[valueObject/Attribute.ts:11](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Attribute.ts#L11)
 
 ***
 
@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[valueObject/Attribute.ts:12](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Attribute.ts#L12)
+[valueObject/Attribute.ts:12](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Attribute.ts#L12)

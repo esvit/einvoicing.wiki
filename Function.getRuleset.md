@@ -16,4 +16,4 @@
 
 ## Defined in
 
-[rulesets.ts:15](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/rulesets.ts#L15)
+[rulesets.ts:15](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/rulesets.ts#L15)

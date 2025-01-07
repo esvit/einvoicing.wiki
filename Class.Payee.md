@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the additional identifiers.
 
 #### Defined in
 
-[valueObject/Payee.ts:52](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Payee.ts#L52)
+[valueObject/Payee.ts:52](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payee.ts#L52)
 
 ***
 
@@ -110,7 +110,7 @@ Set the company ID.
 
 #### Defined in
 
-[valueObject/Payee.ts:38](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Payee.ts#L38)
+[valueObject/Payee.ts:38](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payee.ts#L38)
 
 ***
 
@@ -144,7 +144,7 @@ Set the payee name.
 
 #### Defined in
 
-[valueObject/Payee.ts:24](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Payee.ts#L24)
+[valueObject/Payee.ts:24](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payee.ts#L24)
 
 ## Methods
 
@@ -168,7 +168,7 @@ Set the payee name.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -182,7 +182,7 @@ Set the payee name.
 
 #### Defined in
 
-[valueObject/Payee.ts:63](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Payee.ts#L63)
+[valueObject/Payee.ts:63](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payee.ts#L63)
 
 ***
 
@@ -202,4 +202,4 @@ Set the payee name.
 
 #### Defined in
 
-[valueObject/Payee.ts:17](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/Payee.ts#L17)
+[valueObject/Payee.ts:17](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payee.ts#L17)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the receiving account ID.
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:30](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L30)
+[valueObject/PaymentTransfer.ts:30](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentTransfer.ts#L30)
 
 ***
 
@@ -110,7 +110,7 @@ Set the receiving account name.
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:44](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L44)
+[valueObject/PaymentTransfer.ts:44](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentTransfer.ts#L44)
 
 ***
 
@@ -144,7 +144,7 @@ Set the service provider ID.
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:58](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L58)
+[valueObject/PaymentTransfer.ts:58](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentTransfer.ts#L58)
 
 ## Methods
 
@@ -168,7 +168,7 @@ Set the service provider ID.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -182,7 +182,7 @@ Set the service provider ID.
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:69](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L69)
+[valueObject/PaymentTransfer.ts:69](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentTransfer.ts#L69)
 
 ***
 
@@ -202,4 +202,4 @@ Set the service provider ID.
 
 #### Defined in
 
-[valueObject/PaymentTransfer.ts:23](https://github.com/esvit/einvoicing/blob/fa6aa5acd1ffc6c1bc48485e2b0efb098bf67823/src/valueObject/PaymentTransfer.ts#L23)
+[valueObject/PaymentTransfer.ts:23](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentTransfer.ts#L23)
