@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the payment card.
 
 #### Defined in
 
-[valueObject/Payment.ts:100](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L100)
+[valueObject/Payment.ts:100](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L100)
 
 ***
 
@@ -110,7 +110,7 @@ Set the payment ID.
 
 #### Defined in
 
-[valueObject/Payment.ts:86](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L86)
+[valueObject/Payment.ts:86](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L86)
 
 ***
 
@@ -144,7 +144,7 @@ Set the payment mandate.
 
 #### Defined in
 
-[valueObject/Payment.ts:128](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L128)
+[valueObject/Payment.ts:128](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L128)
 
 ***
 
@@ -178,7 +178,7 @@ Set the payment means code.
 
 #### Defined in
 
-[valueObject/Payment.ts:58](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L58)
+[valueObject/Payment.ts:58](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L58)
 
 ***
 
@@ -212,7 +212,7 @@ Set the payment means name.
 
 #### Defined in
 
-[valueObject/Payment.ts:72](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L72)
+[valueObject/Payment.ts:72](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L72)
 
 ***
 
@@ -246,7 +246,7 @@ Set the payment terms.
 
 #### Defined in
 
-[valueObject/Payment.ts:44](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L44)
+[valueObject/Payment.ts:44](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L44)
 
 ***
 
@@ -280,7 +280,7 @@ Set the payment transfer.
 
 #### Defined in
 
-[valueObject/Payment.ts:114](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L114)
+[valueObject/Payment.ts:114](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L114)
 
 ## Methods
 
@@ -304,7 +304,7 @@ Set the payment transfer.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -318,7 +318,7 @@ Set the payment transfer.
 
 #### Defined in
 
-[valueObject/Payment.ts:139](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L139)
+[valueObject/Payment.ts:139](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L139)
 
 ***
 
@@ -338,4 +338,4 @@ Set the payment transfer.
 
 #### Defined in
 
-[valueObject/Payment.ts:37](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Payment.ts#L37)
+[valueObject/Payment.ts:37](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Payment.ts#L37)

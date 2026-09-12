@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:22](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L22)
+[valueObject/Party.ts:22](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L22)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:16](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L16)
+[valueObject/Party.ts:16](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L16)
 
 ***
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L18)
+[valueObject/Party.ts:18](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L18)
 
 ***
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:20](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L20)
+[valueObject/Party.ts:20](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L20)
 
 ***
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:21](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L21)
+[valueObject/Party.ts:21](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L21)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:15](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L15)
+[valueObject/Party.ts:15](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L15)
 
 ***
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:17](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L17)
+[valueObject/Party.ts:17](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L17)
 
 ***
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[valueObject/Party.ts:23](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L23)
+[valueObject/Party.ts:23](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L23)
 
 ***
 
@@ -90,4 +90,4 @@
 
 #### Defined in
 
-[valueObject/Party.ts:19](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/Party.ts#L19)
+[valueObject/Party.ts:19](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/Party.ts#L19)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L18)
+[base/ValueObject.ts:18](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L18)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L16)
+[base/ValueObject.ts:16](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L16)
 
 ## Accessors
 
@@ -76,7 +76,7 @@ Set the debited account.
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:40](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentMandate.ts#L40)
+[valueObject/PaymentMandate.ts:40](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/PaymentMandate.ts#L40)
 
 ***
 
@@ -110,7 +110,7 @@ Set the mandate reference.
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:26](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentMandate.ts#L26)
+[valueObject/PaymentMandate.ts:26](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/PaymentMandate.ts#L26)
 
 ## Methods
 
@@ -134,7 +134,7 @@ Set the mandate reference.
 
 #### Defined in
 
-[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/ValueObject.ts#L22)
+[base/ValueObject.ts:22](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/ValueObject.ts#L22)
 
 ***
 
@@ -148,7 +148,7 @@ Set the mandate reference.
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:51](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentMandate.ts#L51)
+[valueObject/PaymentMandate.ts:51](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/PaymentMandate.ts#L51)
 
 ***
 
@@ -168,4 +168,4 @@ Set the mandate reference.
 
 #### Defined in
 
-[valueObject/PaymentMandate.ts:19](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/PaymentMandate.ts#L19)
+[valueObject/PaymentMandate.ts:19](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/PaymentMandate.ts#L19)

@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:13](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/BinaryObject.ts#L13)
+[valueObject/BinaryObject.ts:13](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/BinaryObject.ts#L13)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:12](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/BinaryObject.ts#L12)
+[valueObject/BinaryObject.ts:12](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/BinaryObject.ts#L12)
 
 ***
 
@@ -30,4 +30,4 @@
 
 #### Defined in
 
-[valueObject/BinaryObject.ts:11](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/valueObject/BinaryObject.ts#L11)
+[valueObject/BinaryObject.ts:11](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/valueObject/BinaryObject.ts#L11)

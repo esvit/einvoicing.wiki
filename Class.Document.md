@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[entity/Document.ts:35](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L35)
+[entity/Document.ts:35](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L35)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[entity/Document.ts:33](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L33)
+[entity/Document.ts:33](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L33)
 
 ***
 
@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[base/Entity.ts:17](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/Entity.ts#L17)
+[base/Entity.ts:17](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/Entity.ts#L17)
 
 ***
 
@@ -66,7 +66,7 @@
 
 #### Defined in
 
-[entity/Document.ts:32](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L32)
+[entity/Document.ts:32](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L32)
 
 ***
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/Entity.ts#L18)
+[base/Entity.ts:18](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/Entity.ts#L18)
 
 ## Accessors
 
@@ -114,7 +114,7 @@ Set the attachments.
 
 #### Defined in
 
-[entity/Document.ts:304](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L304)
+[entity/Document.ts:304](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L304)
 
 ***
 
@@ -148,7 +148,7 @@ Set the business process.
 
 #### Defined in
 
-[entity/Document.ts:108](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L108)
+[entity/Document.ts:108](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L108)
 
 ***
 
@@ -182,7 +182,7 @@ Set the buyer.
 
 #### Defined in
 
-[entity/Document.ts:332](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L332)
+[entity/Document.ts:332](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L332)
 
 ***
 
@@ -216,7 +216,7 @@ Set the buyer accounting reference.
 
 #### Defined in
 
-[entity/Document.ts:206](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L206)
+[entity/Document.ts:206](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L206)
 
 ***
 
@@ -250,7 +250,7 @@ Set the buyer reference.
 
 #### Defined in
 
-[entity/Document.ts:192](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L192)
+[entity/Document.ts:192](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L192)
 
 ***
 
@@ -284,7 +284,7 @@ Set the charges.
 
 #### Defined in
 
-[entity/Document.ts:458](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L458)
+[entity/Document.ts:458](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L458)
 
 ***
 
@@ -318,7 +318,7 @@ Set the contract reference.
 
 #### Defined in
 
-[entity/Document.ts:276](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L276)
+[entity/Document.ts:276](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L276)
 
 ***
 
@@ -352,7 +352,7 @@ Set the currency.
 
 #### Defined in
 
-[entity/Document.ts:178](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L178)
+[entity/Document.ts:178](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L178)
 
 ***
 
@@ -386,7 +386,7 @@ Set the customization ID.
 
 #### Defined in
 
-[entity/Document.ts:94](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L94)
+[entity/Document.ts:94](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L94)
 
 ***
 
@@ -420,7 +420,7 @@ Set the delivery.
 
 #### Defined in
 
-[entity/Document.ts:360](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L360)
+[entity/Document.ts:360](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L360)
 
 ***
 
@@ -438,7 +438,7 @@ Get the document type.
 
 #### Defined in
 
-[entity/Document.ts:66](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L66)
+[entity/Document.ts:66](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L66)
 
 ***
 
@@ -472,7 +472,7 @@ Set the due date.
 
 #### Defined in
 
-[entity/Document.ts:136](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L136)
+[entity/Document.ts:136](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L136)
 
 ***
 
@@ -510,7 +510,7 @@ Set the document ID.
 
 #### Defined in
 
-[entity/Document.ts:80](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L80)
+[entity/Document.ts:80](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L80)
 
 ***
 
@@ -544,7 +544,7 @@ Set the issue date.
 
 #### Defined in
 
-[entity/Document.ts:122](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L122)
+[entity/Document.ts:122](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L122)
 
 ***
 
@@ -578,7 +578,7 @@ Set the document lines.
 
 #### Defined in
 
-[entity/Document.ts:430](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L430)
+[entity/Document.ts:430](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L430)
 
 ***
 
@@ -612,7 +612,7 @@ Set the notes.
 
 #### Defined in
 
-[entity/Document.ts:164](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L164)
+[entity/Document.ts:164](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L164)
 
 ***
 
@@ -646,7 +646,7 @@ Set the originator document reference.
 
 #### Defined in
 
-[entity/Document.ts:234](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L234)
+[entity/Document.ts:234](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L234)
 
 ***
 
@@ -680,7 +680,7 @@ Set the paid amount.
 
 #### Defined in
 
-[entity/Document.ts:402](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L402)
+[entity/Document.ts:402](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L402)
 
 ***
 
@@ -714,7 +714,7 @@ Set the payee.
 
 #### Defined in
 
-[entity/Document.ts:346](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L346)
+[entity/Document.ts:346](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L346)
 
 ***
 
@@ -748,7 +748,7 @@ Set the payment.
 
 #### Defined in
 
-[entity/Document.ts:444](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L444)
+[entity/Document.ts:444](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L444)
 
 ***
 
@@ -782,7 +782,7 @@ Set the period end date.
 
 #### Defined in
 
-[entity/Document.ts:388](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L388)
+[entity/Document.ts:388](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L388)
 
 ***
 
@@ -816,7 +816,7 @@ Set the period start date.
 
 #### Defined in
 
-[entity/Document.ts:374](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L374)
+[entity/Document.ts:374](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L374)
 
 ***
 
@@ -850,7 +850,7 @@ Set the preceding invoice reference.
 
 #### Defined in
 
-[entity/Document.ts:290](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L290)
+[entity/Document.ts:290](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L290)
 
 ***
 
@@ -884,7 +884,7 @@ Set the purchase order reference.
 
 #### Defined in
 
-[entity/Document.ts:220](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L220)
+[entity/Document.ts:220](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L220)
 
 ***
 
@@ -918,7 +918,7 @@ Set the rounding amount.
 
 #### Defined in
 
-[entity/Document.ts:416](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L416)
+[entity/Document.ts:416](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L416)
 
 ***
 
@@ -936,7 +936,7 @@ Get the ruleset.
 
 #### Defined in
 
-[entity/Document.ts:73](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L73)
+[entity/Document.ts:73](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L73)
 
 ***
 
@@ -970,7 +970,7 @@ Set the sales order reference.
 
 #### Defined in
 
-[entity/Document.ts:248](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L248)
+[entity/Document.ts:248](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L248)
 
 ***
 
@@ -1004,7 +1004,7 @@ Set the seller.
 
 #### Defined in
 
-[entity/Document.ts:318](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L318)
+[entity/Document.ts:318](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L318)
 
 ***
 
@@ -1038,7 +1038,7 @@ Set the tax amount.
 
 #### Defined in
 
-[entity/Document.ts:500](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L500)
+[entity/Document.ts:500](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L500)
 
 ***
 
@@ -1072,7 +1072,7 @@ Set the tax currency.
 
 #### Defined in
 
-[entity/Document.ts:514](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L514)
+[entity/Document.ts:514](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L514)
 
 ***
 
@@ -1106,7 +1106,7 @@ Set the taxes.
 
 #### Defined in
 
-[entity/Document.ts:486](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L486)
+[entity/Document.ts:486](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L486)
 
 ***
 
@@ -1140,7 +1140,7 @@ Set the tax point date.
 
 #### Defined in
 
-[entity/Document.ts:472](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L472)
+[entity/Document.ts:472](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L472)
 
 ***
 
@@ -1174,7 +1174,7 @@ Set the tender or lot reference.
 
 #### Defined in
 
-[entity/Document.ts:262](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L262)
+[entity/Document.ts:262](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L262)
 
 ***
 
@@ -1208,7 +1208,7 @@ Set the document type.
 
 #### Defined in
 
-[entity/Document.ts:150](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L150)
+[entity/Document.ts:150](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L150)
 
 ***
 
@@ -1240,7 +1240,7 @@ Set the xml namespaces.
 
 #### Defined in
 
-[entity/Document.ts:528](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L528)
+[entity/Document.ts:528](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L528)
 
 ## Methods
 
@@ -1264,7 +1264,7 @@ Set the xml namespaces.
 
 #### Defined in
 
-[base/Entity.ts:29](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/Entity.ts#L29)
+[base/Entity.ts:29](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/Entity.ts#L29)
 
 ***
 
@@ -1282,7 +1282,7 @@ Set the xml namespaces.
 
 #### Defined in
 
-[base/Entity.ts:53](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/base/Entity.ts#L53)
+[base/Entity.ts:53](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/base/Entity.ts#L53)
 
 ***
 
@@ -1300,7 +1300,7 @@ Set the xml namespaces.
 
 #### Defined in
 
-[entity/Document.ts:539](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L539)
+[entity/Document.ts:539](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L539)
 
 ***
 
@@ -1314,7 +1314,7 @@ Set the xml namespaces.
 
 #### Defined in
 
-[entity/Document.ts:57](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L57)
+[entity/Document.ts:57](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L57)
 
 ***
 
@@ -1342,4 +1342,4 @@ Set the xml namespaces.
 
 #### Defined in
 
-[entity/Document.ts:46](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/entity/Document.ts#L46)
+[entity/Document.ts:46](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/entity/Document.ts#L46)

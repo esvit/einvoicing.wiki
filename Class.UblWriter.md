@@ -66,7 +66,7 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:293](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/writers/UblWriter.ts#L293)
+[writers/UblWriter.ts:293](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/writers/UblWriter.ts#L293)
 
 ***
 
@@ -158,7 +158,7 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:306](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/writers/UblWriter.ts#L306)
+[writers/UblWriter.ts:306](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/writers/UblWriter.ts#L306)
 
 ***
 
@@ -270,7 +270,7 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:264](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/writers/UblWriter.ts#L264)
+[writers/UblWriter.ts:264](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/writers/UblWriter.ts#L264)
 
 ***
 
@@ -294,7 +294,7 @@
 
 #### Defined in
 
-[writers/UblWriter.ts:19](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/writers/UblWriter.ts#L19)
+[writers/UblWriter.ts:19](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/writers/UblWriter.ts#L19)
 
 ***
 
@@ -322,4 +322,4 @@
 
 #### Defined in
 
-[writers/AbstractWriter.ts:14](https://github.com/esvit/einvoicing/blob/3f0bab9b56839059498decbc906fa19002e3cf73/src/writers/AbstractWriter.ts#L14)
+[writers/AbstractWriter.ts:14](https://github.com/esvit/einvoicing/blob/82a46b37e26a09ad19c4caa66e0dcb6b2e487739/src/writers/AbstractWriter.ts#L14)
